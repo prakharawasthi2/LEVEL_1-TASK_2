@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Lavishly+Yours&family=Lexend:wght@100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Merienda:wght@300..900&family=Outfit:wght@100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Libertinus Sans", sans-serif;
+    color: #fff;
+}
+
+body {
+    overflow-x: hidden;
+      background-color: #1E1E1E;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    background-color: black;
+    height: 10vh;
+    width: 100vw;
+}
+
+.header h1 {
+    font-family: "Merienda", cursive;
+    font-size: 2vw;
+    margin-left: 2em;
+}
+
+.links {
+    font-size: clamp(1.3em, 1.5em, 1.5em);
+    width: 40vw;
+    display: flex;
+    justify-content: space-around;
+    margin-right: 2em;
+}
+
+.links a {
+    font-size: larger;
+    color: white;
+    text-decoration: none;
+    padding: 0.5em;
+    border-radius: 20%;
+}
+
+.links a:hover {
+    color: rgb(4, 97, 204);
+    background-color: rgb(102, 100, 100);
+}
+
+#home {
+    height: 100vh;
+    width: 100vw;
+}
+
+.img {
+    position: relative;
+    top: 5em;
+    margin-left: 75vw;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-image: url("images/employee.png");
+    height: 20vw;
+    width: 20vw;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+}
+
+#home h2 {
+    position: relative;
+    bottom: clamp(20vh,23vh,25vh);
+    left: 2em;
+    width: clamp(45vw,60vw,70vw);
+}
+
+.ri-twitter-x-line {
+    color: #111;
+    position: relative;
+    left: 7%;
+    bottom: 5em;
+    font-size: 2em;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.ri-linkedin-fill {
+    position: relative;
+    left: 8.5%;
+    bottom: 5em;
+    font-size: 2em;
+    color: #0A66C2;
+    text-decoration: none;
+}
+
+.hire {
+    color: #fff;
+    position: relative;
+    left: 5%;
+    bottom: 2.6em;
+    position: relative;
+    left: 5%;
+    bottom: 8em;
+    font-size: 1.3em;
+    padding: 0.75em;
+    border-radius: 20%;
+    background-color: rgb(36, 40, 46);
+    box-shadow: 5px 5px 5px rgb(2, 1, 1);
+}
+
+.hire:hover {
+    opacity: 0.7;
+}
+
+#about {
+    height: 60vh;
+    width: 100vw;
+}
+
+#about h1 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 2.4vw;
+    height: 5vh;
+    width: 100vw;
+}
+
+#about h2 { 
+    margin-left: 0.5em;
+    margin-top: 2.5em;
+    text-align: start;
+    font-size: 1.3vw;
+    width: 99%;
+    height: 4em;
+}
+#project {
+    height: 40vh;
+    width: 100vw;
+}
+#project h1{
+    font-size: 2em;
+    text-align: center;
+} 
+#project a{
+    display: flex;
+    justify-content: center;
+    margin-top: 2em;
+    font-size:1.5em;
+    width: 100vw;
+    animation: color_changing 3s linear infinite;
+} 
+@keyframes color_changing{
+    0%{
+        color: #fff;
+    }
+    100%{
+   color: #111;
+    }
+}
+#contact{
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    font-size:1em;
+}
